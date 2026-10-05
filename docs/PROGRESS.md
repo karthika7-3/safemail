@@ -42,8 +42,10 @@
 - Passed data integrity tests, with distinct-masked ratio reaching >99%.
 - Dataset has been compiled and is ready for Phase 3.
 
-
-## Next Steps
-- Verify database migrations pass in test pipeline.
-- Implement authentication endpoints.
-- Start building the ML models.
+## Phase 3: Light model and evaluation (Completed)
+- Extracted features in `ml/features.py` combining multilingual SBERT embeddings (`paraphrase-multilingual-MiniLM-L12-v2`), Char N-Grams, and handcrafted rules (threats/urgency, credential asks, URL heuristics, stylometry).
+- Trained robust LightGBM multi-class model (with probability calibration via `CalibratedClassifierCV`) and a separate Logistic Regression head for AI-generated text separation in `ml/train_light.py`.
+- Developed `ml/evaluate.py` calculating test/hard-test performance metrics, including macro F1, calibration (ECE), and generating 95% bootstrap confidence intervals.
+- Found that the baseline model (Length+URL only) perfectly discriminates the current dataset splits because of differences in the authored dataset (phishing messages have URLs/varying lengths; legitimate messages are uniformly short text). Model Card warns of this artifact.
+- Documented findings in `docs/MODEL_CARD.md`.
+- Pipeline output artifacts successfully populated in `ml/artifacts/metrics.json` (Real Test Accuracy: 79.49%, F1: 79.47%).

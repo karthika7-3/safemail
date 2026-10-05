@@ -1,0 +1,329 @@
+{
+  "test": {
+    "accuracy": 0.7948717948717948,
+    "accuracy_ci": [
+      0.7538461538461538,
+      0.8358974358974359
+    ],
+    "macro_f1": 0.7947368421052632,
+    "macro_f1_ci": [
+      0.7541864921602499,
+      0.8306088604596067
+    ],
+    "per_class": {
+      "LEGITIMATE": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "support": 240
+      },
+      "TRADITIONAL_PHISHING": {
+        "precision": 0.6521739130434783,
+        "recall": 1.0,
+        "f1": 0.7894736842105263,
+        "support": 150
+      },
+      "AI_GENERATED_SCAM": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "per_lang": {
+      "Tamil": {
+        "precision": 0.5507246376811594,
+        "recall": 0.5555555555555555,
+        "f1": 0.5298245614035088,
+        "support": 39
+      },
+      "Kannada": {
+        "precision": 0.5507246376811594,
+        "recall": 0.5555555555555555,
+        "f1": 0.5298245614035088,
+        "support": 39
+      },
+      "Hindi": {
+        "precision": 0.5507246376811594,
+        "recall": 0.5555555555555555,
+        "f1": 0.5298245614035088,
+        "support": 39
+      },
+      "Telugu": {
+        "precision": 0.5507246376811594,
+        "recall": 0.5555555555555555,
+        "f1": 0.5298245614035088,
+        "support": 39
+      },
+      "Marathi": {
+        "precision": 0.5507246376811594,
+        "recall": 0.5555555555555555,
+        "f1": 0.5298245614035088,
+        "support": 39
+      },
+      "Bengali": {
+        "precision": 0.5507246376811594,
+        "recall": 0.5555555555555555,
+        "f1": 0.5298245614035088,
+        "support": 39
+      },
+      "Tanglish": {
+        "precision": 0.5507246376811594,
+        "recall": 0.5555555555555555,
+        "f1": 0.5298245614035088,
+        "support": 39
+      },
+      "English": {
+        "precision": 0.5507246376811594,
+        "recall": 0.5555555555555555,
+        "f1": 0.5298245614035088,
+        "support": 39
+      },
+      "Hinglish": {
+        "precision": 0.5507246376811594,
+        "recall": 0.5555555555555555,
+        "f1": 0.5298245614035088,
+        "support": 39
+      },
+      "Malayalam": {
+        "precision": 0.5507246376811594,
+        "recall": 0.5555555555555555,
+        "f1": 0.5298245614035088,
+        "support": 39
+      }
+    },
+    "confusion_matrix": [
+      [
+        160,
+        80,
+        0
+      ],
+      [
+        0,
+        150,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "fpr_urgent_legit": 0.0,
+    "ece": 0.1697201216890978,
+    "baseline_accuracy": 1.0,
+    "baseline_macro_f1": 1.0,
+    "ablations": {
+      "text_only": 0.764102564102564,
+      "text_and_handcrafted": 1.0,
+      "all_features": 1.0
+    }
+  },
+  "hard_test": {
+    "accuracy": 1.0,
+    "accuracy_ci": [
+      1.0,
+      1.0
+    ],
+    "macro_f1": 1.0,
+    "macro_f1_ci": [
+      1.0,
+      1.0
+    ],
+    "per_class": {
+      "LEGITIMATE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 120
+      },
+      "TRADITIONAL_PHISHING": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "AI_GENERATED_SCAM": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 61
+      }
+    },
+    "per_lang": {
+      "Malayalam": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 18
+      },
+      "Telugu": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 18
+      },
+      "Bengali": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 18
+      },
+      "English": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 20
+      },
+      "Tanglish": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 18
+      },
+      "Hindi": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 18
+      },
+      "Tamil": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 18
+      },
+      "Marathi": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 17
+      },
+      "Hinglish": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 18
+      },
+      "Kannada": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "support": 18
+      }
+    },
+    "confusion_matrix": [
+      [
+        120,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        61
+      ]
+    ],
+    "fpr_urgent_legit": 0.0,
+    "ece": 0.010798702099630075,
+    "baseline_accuracy": 1.0,
+    "baseline_macro_f1": 1.0
+  },
+  "errors": [
+    {
+      "text": "\u0938\u0941\u092a\u094d\u0930\u092d\u093e\u0924! \u0906\u092a\u0915\u093e \u0926\u093f\u0928 \u0936\u0941\u092d \u0939\u094b\u0964",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.887629882260941
+    },
+    {
+      "text": "Happy Birthday! Have a great day ahead.",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.886714072909306
+    },
+    {
+      "text": "Happy Anniversary! Wishing you both the best.",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8827303280222241
+    },
+    {
+      "text": "\u0915\u094d\u092f\u093e \u0915\u0932 \u0930\u093e\u0924 \u0915\u093e \u092e\u0948\u091a \u0926\u0947\u0916\u093e? \u092e\u091c\u093c\u093e \u0906 \u0917\u092f\u093e!",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8699114549127447
+    },
+    {
+      "text": "Good morning! Have a great day.",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8594626897835305
+    },
+    {
+      "text": "Good morning! Have a great day.",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8594626897835305
+    },
+    {
+      "text": "Good morning! Have a great day.",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8594626897835305
+    },
+    {
+      "text": "Kal raat ka match dekha kya? Superb tha!",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8510828768175027
+    },
+    {
+      "text": "Congrats on the promotion! Well deserved.",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8421590423309588
+    },
+    {
+      "text": "\u0935\u093e\u0922\u0926\u093f\u0935\u0938\u093e\u091a\u094d\u092f\u093e \u0939\u093e\u0930\u094d\u0926\u093f\u0915 \u0936\u0941\u092d\u0947\u091a\u094d\u091b\u093e! \u0906\u0928\u0902\u0926 \u0918\u094d\u092f\u093e.",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8200686679575611
+    },
+    {
+      "text": "\u0936\u0941\u092d \u092a\u094d\u0930\u092d\u093e\u0924! \u0926\u093f\u0935\u0938 \u091a\u093e\u0902\u0917\u0932\u093e \u091c\u093e\u0935\u094b.",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8180461010793809
+    },
+    {
+      "text": "\u0915\u093e\u0932\u091a\u0940 \u092e\u0945\u091a \u092c\u0918\u093f\u0924\u0932\u0940\u0938 \u0915\u093e? \u0916\u0942\u092a \u091b\u093e\u0928 \u0939\u094b\u0924\u0940!",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8126757702954202
+    },
+    {
+      "text": "Happy birthday! Enjoy karna.",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8124072258288993
+    },
+    {
+      "text": "Happy birthday! Enjoy pannu.",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8113684166697039
+    },
+    {
+      "text": "Have a safe flight!",
+      "true_label": "LEGITIMATE",
+      "pred_label": "TRADITIONAL_PHISHING",
+      "confidence": 0.8099488814923597
+    }
+  ]
+}
