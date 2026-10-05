@@ -1,0 +1,120 @@
+{"text": "আপনার ব্যাঙ্ক অ্যাকাউন্ট থেকে ৫০০ টাকা কেটে নেওয়া হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "আপনার ফ্লিপকার্ট অর্ডার আজ ডেলিভারি করা হবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "আগামীকাল সকাল ১০টায় অফিসে মিটিং আছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "office"}
+{"text": "আপনার বিদ্যুতের বিল ৮৫০ টাকা। দয়া করে জমা দিন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "bill"}
+{"text": "আজ আপনার বেতন অ্যাকাউন্টে জমা হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "আমরা কি আজ রাতে দেখা করতে পারি?", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "আগামীকাল বিকেল ৫টায় ডাক্তারের সাথে অ্যাপয়েন্টমেন্ট কনফার্ম হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "appointment"}
+{"text": "এই সপ্তাহের রিপোর্টটা একটু চেক করবেন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আপনার ফ্লাইট সঠিক সময়ে ছাড়বে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "আপনার OTP 123456। এটি কারও সাথে শেয়ার করবেন না।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "তুমি ফ্রি হলে আমাকে কল করো।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "আপনার খাবারের অর্ডার রেডি আছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "আগামীকাল দুপুর ১টায় টিম মিটিং আছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "আপনার অ্যাকাউন্টে ১০০০ টাকা জমা হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "শুভ জন্মদিন! এনজয় করো।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "এই মাসের স্টেটমেন্ট পাঠিয়ে দিন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আপনার ক্যাব আর ৫ মিনিটের মধ্যে আসবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "ক্রেডিট কার্ড পেমেন্ট ২০০০ টাকা সফল হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "প্রজেক্টের কাজ আগামী সপ্তাহ পর্যন্ত বাড়ানো হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আমি বাড়ি পৌঁছে গেছি। পরে কথা বলছি।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "লেনদেনের জন্য OTP 998877। ৫ মিনিট বৈধ।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "পার্সেলটি আপনার দরজার কাছে রাখা হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "মিটিংটা কি ৩টের সময় করা যাবে?", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "জলের বিল ৩৫০ টাকা জমা দিতে হবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "bill"}
+{"text": "আপনার EMI ৪৫০০ টাকা সফলভাবে কাটা হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "কালকের ম্যাচটা দেখেছিলে? দারুণ ছিল!", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "ডেন্টিস্টের অ্যাপয়েন্টমেন্ট আগামীকাল সকাল ১০টায়।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "appointment"}
+{"text": "আজকের মিটিংয়ের নোটস অ্যাটাচ করেছি।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আপনার ট্রেনের টিকিট কনফার্ম হয়েছে। সিট B4-12।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "লগইন OTP: 112233। কাউকে বলবেন না।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "মা তোমাকে কল করতে বলেছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "সুইগির অর্ডার ১০ মিনিটের মধ্যে চলে আসবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "আমি যে PR পাঠিয়েছি ওটা অ্যাপ্রুভ করে দাও।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "অ্যাকাউন্টে ৫০০০ টাকা জমা হয়েছে। ব্যালেন্স ১৫০০০ টাকা।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "প্রোমোশন পাওয়ার জন্য অভিনন্দন!", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "সিকিউরিটি ট্রেনিং তাড়াতাড়ি শেষ করুন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আপনার ওলা ড্রাইভার চলে এসেছেন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "লোনের EMI ৮০০০ টাকা পাওয়া গেছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "আজ রাতে সার্ভার মেইনটেন্যান্স হবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আমার ৫ মিনিট লেট হবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "লগইন করার জন্য OTP 556677 ব্যবহার করুন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "অ্যামাজন পার্সেল আগামীকাল ডেলিভারি হবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "তুমি কি মিটিংয়ে আসছ?", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "গ্যাসের বিল ৯০০ টাকা জমা দিন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "bill"}
+{"text": "২০০০ টাকা সফলভাবে ট্রান্সফার হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "ওই কেকটার রেসিপি আমাকে পাঠাস।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "সেলুনের অ্যাপয়েন্টমেন্ট বিকেল ৫টায় আছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "appointment"}
+{"text": "গত মাসের বিল অ্যাটাচ করে দিয়েছি।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আপনার বাস সকাল ৮টায় ছাড়বে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "ভেরিফিকেশন কোড: 889900।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "কাল কটায় দেখা হবে?", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "আপনার মুদিখানার জিনিস বিকেল ৪-৬টার মধ্যে আসবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "উইকলি রিপোর্ট পাঠাতে ভুলবেন না।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "অ্যাকাউন্টে সুদ ১২০ টাকা জমা হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "শুভ বিবাহবার্ষিকী!", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "নতুন নিয়মগুলো একবার চেক করে নেবেন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আপনার ফ্লাইট ৩০ মিনিট দেরিতে ছাড়বে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "মোবাইল রিচার্জ ৫০০ টাকা সফল হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "নতুন আপডেট লাইভ হয়ে গেছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আমি ১০ মিনিটের মধ্যে কল করছি।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "সিকিউরিটি কোড 223344।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "মিনত্রার পার্সেল আজ চলে আসবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "কাল আমরা প্রজেক্ট নিয়ে আলোচনা করব।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "ইন্টারনেট বিল ১৫০০ টাকা জমা দিতে হবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "bill"}
+{"text": "UPI এর মাধ্যমে ৩০০ টাকা পেমেন্ট হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "সিনেমার টিকিট বুক করেছিস?", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "গাড়ির সার্ভিসের জন্য সময় বুক করা হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "appointment"}
+{"text": "বাজেটের ডিটেইলস অ্যাটাচ করা হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "হোটেল বুকিং কনফার্ম হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "OTP কোড 778899।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "আসার সময় একটু দুধ নিয়ে আসিস।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "ওষুধের অর্ডার ডেলিভারির জন্য বেরিয়ে গেছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "জিরা টিকিট আপডেট করে দিন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "স্যালারি অ্যাডভান্স ৫০০০ টাকা অ্যাকাউন্টে ঢুকেছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "উপহারের জন্য অনেক ধন্যবাদ!", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "মিটিং আর ১০ মিনিটের মধ্যে শুরু হবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "ট্রেনের টিকিট PNR: 9988776655।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "ইন্স্যুরেন্স প্রিমিয়াম ২৫০০ টাকা জমা দেওয়া হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "ডিজাইন ফাইল আপলোড করে দেওয়া হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আমি বাইরে আছি, তাড়াতাড়ি আয়।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "লগইন PIN 1234।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "কুরিয়ার দুপুর ২-৪টের মধ্যে আসবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "আজ কাজের রিভিউ করা যাক।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "পোস্টপেইড বিল ৬০০ টাকা এসেছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "bill"}
+{"text": "NEFT এর মাধ্যমে ১০০০০ টাকা পাঠানো হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "সফর শুভ হোক!", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "কুকুরকে ডাক্তারের কাছে নিয়ে যাওয়ার অ্যাপয়েন্টমেন্ট আছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "appointment"}
+{"text": "NDA সই করে দিন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "ফ্লাইটের চেক-ইন কমপ্লিট হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "ইমেইল ভেরিফিকেশন কোড 554433।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "আমরা কি কফি শপে দেখা করতে পারি?", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "পিৎজা চলে আসছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "স্লাইডগুলো একটু শেয়ার করে দেবেন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "৪৫০ টাকা রিফান্ড হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "এখন শরীর কেমন আছে?", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "অ্যাপ্রাইজাল ফর্ম ফিলআপ করুন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "আপনার গাড়ি চলে এসেছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "SIP এর জন্য ২০০০ টাকা কাটা হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "ক্লায়েন্ট মিটিং ভালোভাবে শেষ হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "শুভ সকাল! দিনটা ভালো কাটুক।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "OTP 991122।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "সবজি ডেলিভারির জন্য চলে এসেছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "কোডটা মেইন ব্রাঞ্চে মার্জ করে দাও।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "DTH রিচার্জ ৩৫০ টাকা সফল হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "bill"}
+{"text": "FD ৫০০০০ টাকা ম্যাচিওর হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "ওখানে পৌঁছে আমাকে বলিস।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "চোখ দেখানোর সময় বিকেল ৪টেয়।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "appointment"}
+{"text": "নতুন পলিসি একবার চেক করে নিন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "বোর্ডিং পাস রেডি আছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "PIN কোড 334455।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "otp"}
+{"text": "কথা বলার জন্য কি ফ্রি আছিস?", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "ইলেকট্রনিক জিনিস পাঠানো হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "delivery"}
+{"text": "সার্ভার লগ চেক করে নিন।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "office"}
+{"text": "ATM থেকে ১০০০ টাকা তুলেছি।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "সাহায্য করার জন্য ধন্যবাদ।", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
+{"text": "সোমবার অফিসে ছুটি।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "ড্রাইভার ৫ মিনিটের মধ্যে চলে আসবে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "travel"}
+{"text": "মিউচুয়াল ফান্ডে ১০০০ টাকা জমা দেওয়া হয়েছে।", "label": "LEGITIMATE", "language": "Bengali", "channel": "sms", "group": "finance"}
+{"text": "নতুন ডিজাইনের ব্যাপারে আপনার মতামত জানান।", "label": "LEGITIMATE", "language": "Bengali", "channel": "email", "group": "office"}
+{"text": "শিগগিরই দেখা হবে!", "label": "LEGITIMATE", "language": "Bengali", "channel": "chat", "group": "personal"}
