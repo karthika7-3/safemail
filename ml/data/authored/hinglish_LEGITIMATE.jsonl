@@ -1,0 +1,120 @@
+{"text": "Aapke bank account se Rs.500 debit ho gaye hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Flipkart order aaj aapko deliver ho jayega.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Kal subah 10 baje office mein meeting hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "office"}
+{"text": "Bijli ka bill Rs.850 hai. Please pay kar dein.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "bill"}
+{"text": "Aaj aapki salary account mein aa gayi hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Kya hum aaj raat mil sakte hain?", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Doctor ke saath aapki appointment kal evening 5 baje confirm hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "appointment"}
+{"text": "Is week ki report thoda check kar lena.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Aapki flight correct time par hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "Aapka OTP 123456 hai. Kisi ke saath share na karein.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Jab tum free ho to mujhe call karna.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Aapka khane ka order ready hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Kal dopahar 1 baje team meeting hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "Aapke account mein Rs.1000 credit ho gaye hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Happy birthday! Enjoy karna.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Is month ka statement bhej dijiye.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Aapki cab bas 5 mins mein aa rahi hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "Credit card payment Rs.2000 successful ho gaya.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Project ka kaam next week tak extend ho gaya hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Main ghar pahunch gaya hoon. Baad mein baat karta hoon.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Transaction ke liye OTP 998877 hai. 5 mins valid.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Parcel aapke darwaze par rakha hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Kya meeting ko 3 baje shift kar sakte hain?", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "Water bill Rs.350 pay karna hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "bill"}
+{"text": "Aapki EMI Rs.4500 successful debit ho gayi hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Kal raat ka match dekha kya? Superb tha!", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Dentist appointment kal subah 10 baje hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "appointment"}
+{"text": "Aaj ki meeting ke notes attach kar diye hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Aapki train ticket confirm ho gayi hai. Seat B4-12.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "Login OTP: 112233. Ise kisi ko mat batana.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Mummy ne kaha ki unhe call kar lena.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Swiggy order 10 mins mein aa jayega.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Maine jo PR bheji hai usko approve kar do.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "Account mein Rs.5000 credit ho gaye hain. Balance Rs.15000.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Promotion ke liye badhai ho!", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Security training jaldi khatam kar lijiye.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Aapka Ola driver pahunch gaya hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "Loan EMI Rs.8000 receive ho gayi hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Aaj raat server maintenance hone wala hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Mujhe 5 mins late ho jayega.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Login karne ke liye OTP 556677 use karein.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Amazon parcel kal deliver ho jayega.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Kya tum meeting attend kar rahe ho?", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "Gas bill Rs.900 pay kar dijiye.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "bill"}
+{"text": "Rs.2000 successfully transfer ho gaye hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Mujhe us cake ki recipe bhej dena.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Salon appointment evening 5 baje hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "appointment"}
+{"text": "Pichle month ka bill attach kar diya hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Aapki bus subah 8 baje niklegi.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "Verification code: 889900.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Kal kitne baje milna hai?", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Aapka ration sham 4-6 baje tak aa jayega.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Weekly report bhejna mat bhoolna.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "Account mein interest Rs.120 credit hua hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Happy wedding anniversary!", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "New rules ek baar check kar lena.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Aapki flight 30 mins late hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "Mobile recharge Rs.500 successful ho gaya.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "New update live ho chuka hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Main 10 mins mein call karta hoon.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Security code 223344 hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Myntra parcel aaj aa jayega.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Kal hum project ke baare mein discuss karenge.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "Internet bill Rs.1500 pay karna hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "bill"}
+{"text": "UPI se Rs.300 payment ho gaya hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Kya movie ticket book kar liya?", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Car service ke liye time book ho gaya hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "appointment"}
+{"text": "Budget details attach ki gayi hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Hotel booking confirm ho gayi hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "OTP code 778899 hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Aate hue thoda doodh le aana.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Medicine order delivery ke liye nikal gaya hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Jira ticket update kar do.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "Salary advance Rs.5000 credit ho gaya hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Gift ke liye bahut shukriya!", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Meeting bas 10 mins mein shuru hogi.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Train ticket PNR: 9988776655.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "Insurance premium Rs.2500 pay ho gaya.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Design files upload kar di gayi hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Main bahar hoon, jaldi aao.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Login PIN 1234 hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Courier dopahar 2-4 baje tak aa jayega.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Aaj work ka review karte hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "Postpaid bill Rs.600 aaya hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "bill"}
+{"text": "NEFT se Rs.10000 bhej diye gaye hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Safar achha rahe!", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Dog doctor ke paas appointment hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "appointment"}
+{"text": "NDA sign kar dijiye.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Flight check-in complete ho gaya hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "Email verification code 554433 hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Kya hum coffee shop mein mil sakte hain?", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Pizza raste mein hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Slides ko thoda share kar dena.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "Rs.450 refund ho gaya hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Ab tabiyat kaisi hai?", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Appraisal form fill kar dein.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Aapki car aa gayi hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "SIP ke liye Rs.2000 debit ho gaye hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Client meeting acche se khatam ho gayi.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Good morning! Have a great day.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "OTP 991122 hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Sabziyaan delivery ke liye aa gayi hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Code ko main branch mein merge kar do.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "DTH recharge Rs.350 successful raha.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "bill"}
+{"text": "FD Rs.50000 mature ho gayi hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Wahan pahunch kar mujhe batana.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Eye checkup shaam 4 baje hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "appointment"}
+{"text": "New policy ek baar check kar lein.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Boarding pass ready hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "PIN code 334455 hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "otp"}
+{"text": "Kya tum baat karne ke liye free ho?", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Electronic items dispatch ho gaye hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "delivery"}
+{"text": "Server logs check kar lijiye.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "office"}
+{"text": "ATM se Rs.1000 nikaal liye hain.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "Help karne ke liye thanks.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
+{"text": "Monday ko office chhutti hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Driver 5 mins mein aa raha hai.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "travel"}
+{"text": "Mutual fund mein Rs.1000 jama ho gaye.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "sms", "group": "finance"}
+{"text": "New design par apna opinion dein.", "label": "LEGITIMATE", "language": "Hinglish", "channel": "email", "group": "office"}
+{"text": "Jaldi milte hain!", "label": "LEGITIMATE", "language": "Hinglish", "channel": "chat", "group": "personal"}
