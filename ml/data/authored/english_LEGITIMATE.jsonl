@@ -1,0 +1,120 @@
+{"text": "Your OTP for login is 382910. Do not share.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Your Amazon package will be delivered today by 9 PM.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Meeting at 3 PM in Conference Room A. See you there.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "Electricity bill of Rs.840 is due on 15th. Pay via app.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "bill"}
+{"text": "Salary for October credited. Ref: SAL-992.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Are we still on for dinner tonight?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your appointment with Dr. Smith is confirmed for tmrw.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "appointment"}
+{"text": "Please review the attached quarterly report by EOD.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your flight UK899 is on time. Gate 4.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "OTP to reset your password is 445566.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Hey, can you call me when you are free?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your food order from Zomato is out for delivery.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Reminder: Team lunch tomorrow at 1 PM.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "Your bank a/c ending in 4433 was debited by Rs.500.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Happy Birthday! Have a great day ahead.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Don't forget to submit your timesheet.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your Uber ride is arriving in 5 mins. PIN: 4433", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "Credit card payment of Rs.1200 received. Thanks.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "The project deadline has been extended to Friday.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Just reached home. Let's catch up later.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your OTP for transaction is 998877. Valid for 5 mins.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Package delivered at front door. View photo in app.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Can we reschedule our 2 PM sync to 3 PM?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "Water bill of Rs.350 is generated. Due date 20th.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "bill"}
+{"text": "Your EMI of Rs.4500 was successfully deducted.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Did you watch the match last night? What a game!", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Dentist appointment reminder: Tomorrow at 10 AM.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "appointment"}
+{"text": "Here are the meeting minutes from today's discussion.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Train PNR 443212 chart prepared. Coach B4 Seat 12.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "Login OTP: 112233. Never share this with anyone.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Mom called, she wants you to call her back.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Swiggy instamart order will reach in 10 mins.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Please approve the PR I just raised.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "A/c **1122 credited with Rs.1000. Bal: Rs.5000.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Congrats on the promotion! Well deserved.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Please complete the mandatory security training.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your Ola driver is waiting at the pickup location.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "Loan EMI payment of Rs.8000 received successfully.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "The server maintenance is scheduled for tonight.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "I'm running 5 mins late, save me a seat.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Use OTP 556677 to authenticate your login.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Flipkart order dispatched. Expected by tomorrow.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Are you joining the all-hands meeting?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "Gas bill of Rs.900 is due. Pay now to avoid late fee.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "bill"}
+{"text": "Funds transfer of Rs.2000 to John successful.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Can you send me the recipe for that cake?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your salon appointment is booked for 5 PM.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "appointment"}
+{"text": "Attached is the invoice for last month's services.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your bus to Boston departs at 8 AM from Gate 2.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "Verification code: 889900. Valid for 10 minutes.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "What time are we meeting tomorrow?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your grocery delivery is scheduled between 4-6 PM.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Don't forget to send the weekly status report.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "Account **5544 credited with interest of Rs.120.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Happy Anniversary! Wishing you both the best.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Please review the updated employee handbook.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your flight has been delayed by 30 minutes.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "Payment of Rs.500 received for mobile recharge.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "The new feature is deployed to production.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "I will call you back in 10 mins.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your security code is 223344. Do not share.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Your Myntra package is out for delivery.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Let's discuss the Q3 roadmap tomorrow.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "Internet bill of Rs.1500 is due on 5th.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "bill"}
+{"text": "UPI payment of Rs.300 to Starbucks successful.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Did you get the tickets for the movie?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your car service appointment is confirmed.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "appointment"}
+{"text": "Please find the budget projection attached.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your hotel booking at Hilton is confirmed.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "Auth code: 778899. Expires in 5 mins.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Can you bring some milk on your way back?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your pharmacy order has been dispatched.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Please update the Jira ticket with your status.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "Salary advance of Rs.5000 credited to a/c.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Thanks for the gift! I loved it.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "The townhall meeting starts in 10 mins.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your train ticket is confirmed. PNR: 9988776655.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "Insurance premium of Rs.2500 paid successfully.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "The design assets are uploaded to the drive.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "I'm outside, come down.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your login PIN is 1234. Do not disclose.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Your courier will be delivered between 2-4 PM.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Let's review the sprint backlog today.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "Postpaid bill of Rs.600 generated. Pay by 10th.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "bill"}
+{"text": "NEFT transfer of Rs.10000 to landlord successful.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Have a safe flight!", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your vet appointment is scheduled for 11 AM.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "appointment"}
+{"text": "Please sign the NDA document attached.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your check-in for flight AI101 is successful.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "Code to verify your email is 554433.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Are we still meeting at the cafe?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your pizza is on the way! Track in app.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Can you share the presentation slides?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "Refund of Rs.450 processed to your card.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Hope you are feeling better now.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Reminder: Complete your self-appraisal.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your cab is arriving in a white Swift DZire.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "SIP deduction of Rs.2000 successful.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "The client meeting went well.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Good morning! Have a great day.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your access OTP is 991122. Valid for 10 mins.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Your fresh produce delivery is here.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Please merge the branch into main.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "DTH recharge of Rs.350 successful.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "bill"}
+{"text": "Your fixed deposit of Rs.50000 has matured.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Let me know when you reach.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your eye checkup is scheduled for 4 PM.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "appointment"}
+{"text": "Please find the updated policy attached.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your boarding pass is available in the app.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "Verification PIN: 334455. Do not share.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "otp"}
+{"text": "Are you free for a quick call?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "Your electronics order has been shipped.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "delivery"}
+{"text": "Can you check the logs for errors?", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "office"}
+{"text": "Cash withdrawal of Rs.1000 from ATM successful.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Thanks for your help today.", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
+{"text": "The office will remain closed on Monday.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "Your ride is confirmed. Driver is 5 mins away.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "travel"}
+{"text": "Mutual fund investment of Rs.1000 processed.", "label": "LEGITIMATE", "language": "English", "channel": "sms", "group": "finance"}
+{"text": "Please provide your feedback on the new design.", "label": "LEGITIMATE", "language": "English", "channel": "email", "group": "office"}
+{"text": "See you soon!", "label": "LEGITIMATE", "language": "English", "channel": "chat", "group": "personal"}
