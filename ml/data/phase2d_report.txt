@@ -1,0 +1,186 @@
+--- Phase 2D Report ---
+
+Counts by Class:
+label
+LEGITIMATE              1200
+TRADITIONAL_PHISHING    1200
+AI_GENERATED_SCAM        915
+Name: count, dtype: int64
+
+Counts by Language:
+language
+English      360
+Tamil        330
+Malayalam    330
+Bengali      330
+Hinglish     330
+Kannada      330
+Telugu       330
+Hindi        330
+Tanglish     330
+Marathi      315
+Name: count, dtype: int64
+
+Distinct-masked ratio: 99.25%
+
+8 Samples per Class for required languages (English, Tamil, Hindi, Tanglish, Hinglish):
+
+Language: English
+
+  Class: LEGITIMATE
+    - Insurance premium of Rs.2500 paid successfully.
+    - Your bank a/c ending in 4433 was debited by Rs.500.
+    - Your grocery delivery is scheduled between 4-6 PM.
+    - Train PNR 443212 chart prepared. Coach B4 Seat 12.
+    - Login OTP: 112233. Never share this with anyone.
+    - Your Ola driver is waiting at the pickup location.
+    - Hope you are feeling better now.
+    - Your food order from Zomato is out for delivery.
+
+  Class: TRADITIONAL_PHISHING
+    - IMPORTANT: Update KYC to avoid account suspension! https://hdfcbank-secure.com/suspension
+    - Special offer for you! Claim your reward now: https://pnb-update.com/reward
+    - Unusual login detected! Secure your account: https://sbi-secure-login.com/secure
+    - Security Update Required! Secure account: https://axis-support.in/secure_update
+    - KYC Update Required! Account on hold. https://axis-support.in/hold
+    - Refund processed! Check your account balance: https://sbi-secure-login.com/balance
+    - Dear user, your KYC is pending. Update now: https://axis-support.in/kyc_pending
+    - Customs duty unpaid! Pay Rs.65 to release package: https://indiapost-track.top/duty
+
+  Class: AI_GENERATED_SCAM
+    - Loan Department: We need additional information to process your recent application. Please provide the details at https://sbi-secure-login.com/loan.
+    - Package Delivery: Your shipment is on hold pending address confirmation. Verify details at https://indiapost-track.top/sign.
+    - Job Opportunity: Work from home and earn Rs.35000 weekly. Sign up now at https://amazon-support.in/jobs.
+    - Account Verification: Final reminder to update your KYC details to avoid restrictions. Proceed to https://pnb-update.com/beneficiary.
+    - Action Required: Re-verify your UPI ID to comply with new security standards. Visit https://phonepe-rewards.in/verify.
+    - Loan Services: Your pre-approved loan offer requires your signature. Complete the process at https://sbi-secure-login.com/loan.
+    - Investment Alert: A recent transaction requires your authorization. Confirm the trade at https://icici-update.com/invest.
+    - Legal Department: A notice of default has been issued. Review the details immediately at https://pnb-update.com/legal.
+
+Language: Tamil
+
+  Class: LEGITIMATE
+    - நீங்கள் ஃப்ரீயா இருக்கும்போது எனக்கு கால் பண்ணுங்க.
+    - டிசைன் கோப்புகள் அப்லோட் செய்யப்பட்டுள்ளன.
+    - OTP 991122.
+    - சீக்கிரம் பார்க்கலாம்!
+    - புதிய மாற்றம் நேரலைக்கு வந்துவிட்டது.
+    - உங்கள் மின்சார கட்டணம் ரூ.850. தயவுசெய்து செலுத்தவும்.
+    - NEFT மூலம் ரூ.10000 அனுப்பப்பட்டது.
+    - உங்கள் பேருந்து காலை 8 மணிக்கு கிளம்பும்.
+
+  Class: TRADITIONAL_PHISHING
+    - மின்சார பில் கட்டவில்லை என்றால் இணைப்பு துண்டிக்கப்படும்! https://bijli-bill-update.in/pending
+    - கட்டாய கணக்கு சரிபார்ப்பு! https://pnb-update.com/verification
+    - இலவச ரீசார்ஜ் வெல்லுங்கள்! விண்ணப்பிக்க: http://bit.ly/recharge_apply
+    - KYC தேவை! கணக்கு முடக்கம். https://axis-support.in/hold
+    - வெற்றி பெற்றதற்கு வாழ்த்துக்கள்! பணத்தை பெற: https://sbi-secure-login.com/winning
+    - PAN மற்றும் வங்கிக் கணக்கை உடனே இணைக்கவும்! https://incometax-alert.in/bank_link
+    - மின்சாரம் துண்டிக்கப்படும் அபாயம்! கட்டவும்: https://bijli-bill-update.in/due
+    - பவர் கட் எச்சரிக்கை! உங்கள் பில் கட்டவும்: https://bijli-bill-update.in/powercut
+
+  Class: AI_GENERATED_SCAM
+    - சப்ளையர் புதுப்பிப்பு: நாங்கள் புதிய பேங்கிங் போர்ட்டலுக்கு மாறியுள்ளோம். உங்கள் கட்டண வழிமுறைகளை https://sbi-kyc-update.in/inv தளத்தில் புதுப்பிக்கவும்.
+    - கணக்கு சரிபார்ப்பு: கட்டுப்பாடுகளை தவிர்க்க உங்கள் KYC விவரங்களை புதுப்பிப்பதற்கான இறுதி நினைவூட்டல். https://pnb-update.com/beneficiary தளத்திற்கு செல்லவும்.
+    - டெலிவரி எச்சரிக்கை: உங்கள் பார்சலை இன்று வழங்க முயற்சித்தோம், ஆனால் உறுதிப்படுத்தல் தேவை. https://indiapost-track.top/sign இல் நேரத்தை மாற்றியமைக்கவும்.
+    - சுயவிவர புதுப்பிப்பு: கணக்கின் பாதுகாப்பிற்காக உங்கள் தொடர்பு தகவலை சரிபார்க்க நடவடிக்கை தேவை. https://pnb-update.com/beneficiary தளத்தில் புதுப்பிக்கவும்.
+    - ஊதிய அறிவிப்பு: உங்கள் சமீபத்திய செலவின அறிக்கையில் ஒரு சிக்கல் உள்ளது. விவரங்களை https://hdfcbank-secure.com/payroll இல் ஆராயவும்.
+    - நடவடிக்கை தேவை: சந்தேகத்திற்குரிய நுழைவை நாங்கள் கண்டறிந்துள்ளோம். முழு அணுகலை மீண்டும் பெற https://axis-support.in/sec இல் அடையாளத்தை சரிபார்க்கவும்.
+    - கணக்கு பாதுகாப்பு: கணக்கின் பாதுகாப்பை உறுதி செய்ய உங்கள் பாதுகாப்பு கேள்விகளை புதுப்பிக்கவும். https://pnb-update.com/beneficiary க்கு செல்லவும்.
+    - முக்கியம்: நாங்கள் எங்கள் கட்டண நுழைவாயிலை புதுப்பித்துள்ளோம். https://sbi-kyc-update.in/inv தளத்தில் உள்ள விவரங்களை பயன்படுத்தி பணம் செலுத்தவும்.
+
+Language: Hindi
+
+  Class: LEGITIMATE
+    - वेरिफिकेशन कोड: 889900.
+    - लॉगिन OTP: 112233. इसे किसी को न बताएं।
+    - जब तुम फ्री हो तो मुझे कॉल करना।
+    - नया अपडेट लाइव हो गया है।
+    - लोन EMI 8000 रुपये प्राप्त हुई।
+    - NEFT से 10000 रुपये भेज दिए गए।
+    - आपका OTP 123456 है। इसे किसी के साथ शेयर न करें।
+    - अब तबियत कैसी है?
+
+  Class: TRADITIONAL_PHISHING
+    - ध्यान दें: अपनी पहचान कन्फर्म करें! https://icici-update.com/identity
+    - ज़रूरी: KYC अपडेट नहीं किया तो सस्पेंड! https://hdfcbank-secure.com/suspension
+    - बिजली कनेक्शन कट जाएगा! भरें: https://bijli-bill-update.in/pay_now
+    - आपका पार्सल रोक दिया गया है। 49 रुपये दें: https://indiapost-track.top/fee
+    - पार्सल रुक गया है। फीस की जरूरत है: https://indiapost-track.top/hold
+    - अकाउंट अलर्ट! अपनी डिटेल्स कन्फर्म करें: https://hdfcbank-secure.com/confirm_details
+    - अकाउंट सस्पेंड! तुरंत 1800-XXX-XXXX पर कॉल करें!
+    - बधाई हो! आपको फ्री आईफोन 15 मिला है। लें: http://bit.ly/1234_win
+
+  Class: AI_GENERATED_SCAM
+    - सपोर्ट रिक्वेस्ट: आपकी हाल की इंक्वायरी का सलूशन पेंडिंग है। स्टेटस https://axis-support.in/ticket पर चेक करें।
+    - सैलरी अलर्ट: आपके हाल ही के एक्सपेंस रिपोर्ट में एक दिक्कत है। डिटेल्स https://hdfcbank-secure.com/payroll पर चेक करें।
+    - अकाउंट अपडेट: अपना पोस्टल एड्रेस कन्फर्म करें। https://pnb-update.com/beneficiary पर उसे चेक करें।
+    - प्रिय यूज़र, किसी अनजान डिवाइस से आपका अकाउंट खोलने की कोशिश हो रही है। अकाउंट सेफ रखने के लिए https://hdfcbank-secure.com/auth पर जाएं।
+    - आपका मेंबरशिप रिन्यूअल अमाउंट 1299 रुपये जल्दी ही भरना है। कैंसिल करने के लिए https://amazon-prime-alert.com/cancel पर जाएं।
+    - बैंक फॉलो-अप: क्रेडिट लिमिट बढ़ाने की आपकी रिक्वेस्ट पर हम विचार कर रहे हैं। https://sbi-secure-login.com/loan पर डिटेल्स कन्फर्म करें।
+    - बैंक मैनेजर फॉलो-अप: आपके अकाउंट से जुड़ी कुछ डिटेल्स चेक करनी हैं। https://sbi-secure-login.com/loan पर कृपया कन्फर्म करें।
+    - सिक्योरिटी अलर्ट: आपके अकाउंट में नया डिवाइस अप्रूव हुआ है। https://hdfcbank-secure.com/auth पर उसे चेक करें।
+
+Language: Tanglish
+
+  Class: LEGITIMATE
+    - Loan EMI Rs.8000 receive aagiduchu.
+    - Current bill Rs.850. Please pay pannidunga.
+    - Namma coffee shop la meet pannalama?
+    - Driver 5 mins la vandhuduvaar.
+    - Movie ticket book pannitiya?
+    - Postpaid bill Rs.600 vandhirukku.
+    - Salary advance Rs.5000 credit aagiyirukku.
+    - Salon appointment evening 5 manikku irukku.
+
+  Class: TRADITIONAL_PHISHING
+    - Congrats! Free iPhone 15 win panniyirukeenga. Pera: http://bit.ly/1234_win
+    - Security alert! Ungal identity ah confirm pannu: https://pnb-update.com/confirm
+    - Account alert! Ungal details confirm pannu: https://hdfcbank-secure.com/confirm_details
+    - Free smart watch! Shipping mattum pay pannu: http://bit.ly/smart_watch
+    - Ungalukku mattum special prize! Pera: https://amazon-prizes.com/exclusive
+    - Parcel stop panniyachu. Fee thevai: https://indiapost-track.top/hold
+    - Special bonus ku neenga select aagiyirukeenga! https://icici-update.com/special_bonus
+    - PAN card invalid! Details update pannu: https://incometax-alert.in/invalid
+
+  Class: AI_GENERATED_SCAM
+    - Tax refund alert: Rs.3800 refund ungalukku ready ah irukku. Idha pera https://incometax-alert.in/auth la ungal details check pannunga.
+    - Income tax info: Ungal tax refund Rs.5200 verification la irukku. Panam pera https://incometax-alert.in/auth la PAN confirm pannunga.
+    - Tax dept: Ungal Rs.6000 tax refund calculate aagiyiduchu. Panam transfer panna https://incometax-alert.in/auth la identity check pannunga.
+    - Delivery alert: Ungal parcel delivery ku ready ah irukku. https://indiapost-track.top/sign la ungal iruppai confirm pannunga.
+    - HR dept la irundhu information: Ungal yearly bonus Rs.25000 bank la poda ready ah irukku. Details ah https://icici-update.com/bonus la confirm pannunga.
+    - Subscription renewal: Ungal premium account naalai Rs.1499 ku renew aagum. Idhai cancel panna nenaicha https://amazon-prime-alert.com/cancel ku ponga.
+    - Salary alert: Ungal recent tax deduction pathi action thevai. https://hdfcbank-secure.com/payroll la update pannunga.
+    - Reminder: Ungal yearly subscription Rs.1999 seekiram renew aagum. Idha manage or cancel panna https://amazon-prime-alert.com/cancel ku ponga.
+
+Language: Hinglish
+
+  Class: LEGITIMATE
+    - DTH recharge Rs.350 successful raha.
+    - Aapke account mein Rs.1000 credit ho gaye hain.
+    - Mujhe 5 mins late ho jayega.
+    - Internet bill Rs.1500 pay karna hai.
+    - Myntra parcel aaj aa jayega.
+    - Login PIN 1234 hai.
+    - OTP 991122 hai.
+    - Dog doctor ke paas appointment hai.
+
+  Class: TRADITIONAL_PHISHING
+    - Aapke liye special offer! Prize payein: https://pnb-update.com/reward
+    - Suspicious login! Account check karein: https://hdfcbank-secure.com/suspicious
+    - Power cut hone ka khatra! Pay karein: https://bijli-bill-update.in/due
+    - PAN link karna zaruri hai! Yahan karein: https://incometax-alert.in/do_link
+    - Account security alert! Action lein: https://axis-support.in/security_notice
+    - Bill payment reminder! Turant pay karein: https://bijli-bill-update.in/reminder
+    - Final notice! PAN link karein: https://incometax-alert.in/final_notice
+    - KYC update pending hai! Complete karein: https://hdfcbank-secure.com/complete
+
+  Class: AI_GENERATED_SCAM
+    - Aapke recent loan application ke baare mein bank manager aapse baat karna chahte hain. Iske liye https://sbi-secure-login.com/loan par time fix karein.
+    - Employment: Mahine mein Rs.30000 earn karne wali data entry job hai. Abhi https://amazon-support.in/jobs par apply karein.
+    - Account review: Aapke bank account mein nominee details nahi hain. Account ko sahi maintain karne ke liye https://pnb-update.com/beneficiary par details add karein.
+    - Support team: Aapke ticket ko solve karne ke liye humein aur details chahiye. Required information https://axis-support.in/ticket par dein.
+    - Income tax info: Aapka tax refund Rs.5200 verification mein hai. Paise paane ke liye https://incometax-alert.in/auth par PAN confirm karein.
+    - Legal dept: Aapke account se juda ek important letter https://pnb-update.com/legal par aapke dekhne ka wait kar raha hai.
+    - Delivery alert: Aapka parcel deliver karne ke liye aapke signature ki zarurat hai. Aap kab mil sakte hain, yeh https://indiapost-track.top/sign par batayein.
+    - Important update: RBI ke naye rules ke mutabiq aapka UPI ID verify karna compulsory hai. Service continue rakhne ke liye https://phonepe-rewards.in/verify par update karein.

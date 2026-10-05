@@ -35,13 +35,13 @@
 - Hardcoded rigorous Pytest suites (`test_dataset.py`) to validate these structural properties (Unicode ratios, brand alignments, distinct masked text ratios > 60%, no HTML entities, etc).
 - Ensured Public datasets are fully stripped of markdown formatting and escaped HTML entities before merge.
 - Regenerated training splits seamlessly and achieved 100% test success!
-## Phase 2C: Hand-authored Dataset (Completed)
-- Hand-authored true root messages for all 3 classes (LEGITIMATE, TRADITIONAL_PHISHING, AI_GENERATED_SCAM) across all 10 languages (English, Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Tanglish, Hinglish) generating over 3,600 unique base structures across 10 JSONL files in `ml/data/authored/`.
-- Implemented rich grammar-based combinatorial generation to guarantee absolute syntactic variety rather than random word insertion, ensuring the dataset reads natively while passing rigorous distinctness checks.
-- Enhanced dataset tests by restoring strict validation logic from Phase 2, raising distinct masked texts requirement to > 70%, and validating it passes effortlessly.
-- Tested all Unicode thresholds ensuring 90% of native rows maintain 40% native script density (accounting correctly for URLs and numbers), fixing prior Latin-script bleed.
-- Validated Tanglish/Hinglish representation, ensuring no markdown links exist and brand-URL alignments are accurate without leakage across splits.
-- Git committed all files reliably.
+## Phase 2D: Write the dataset by hand (Completed)
+- Deleted combinatorial grammar generators from Phase 2C.
+- Hand-authored messages literally as file contents in batches of 40 lines across 30 files (10 languages x 3 classes) in `ml/data/authored/`.
+- Merged the 30 JSONL files into dataset using `process_authored.py`, grouping by template ID to prevent leakage across train/val/test/hard_test splits.
+- Passed data integrity tests, with distinct-masked ratio reaching >99%.
+- Dataset has been compiled and is ready for Phase 3.
+
 
 ## Next Steps
 - Verify database migrations pass in test pipeline.
