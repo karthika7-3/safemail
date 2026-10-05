@@ -1,0 +1,120 @@
+{"text": "तुमच्या बँक खात्यातून ५०० रुपये कापले गेले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "तुमची फ्लिपकार्ट ऑर्डर आज डिलिव्हर केली जाईल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "उद्या सकाळी १० वाजता ऑफिसमध्ये मीटिंग आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "office"}
+{"text": "तुमचे वीज बिल ८५० रुपये आहे. कृपया भरून टाका.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "bill"}
+{"text": "आज तुमचा पगार खात्यात जमा झाला आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "आपण आज रात्री भेटू शकतो का?", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "उद्या संध्याकाळी ५ वाजता डॉक्टरांची अपॉइंटमेंट निश्चित झाली आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "appointment"}
+{"text": "या आठवड्याचा रिपोर्ट जरा तपासा.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "तुमचे विमान वेळेवर उडेल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "तुमचा OTP 123456 आहे. तो कोणाशीही शेअर करू नका.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "तू फ्री झाल्यावर मला कॉल कर.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "तुमच्या जेवणाची ऑर्डर तयार आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "उद्या दुपारी १ वाजता टीम मीटिंग आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "तुमच्या खात्यात १००० रुपये जमा झाले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "वाढदिवसाच्या हार्दिक शुभेच्छा! आनंद घ्या.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "या महिन्याचे स्टेटमेंट पाठवून द्या.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "तुमची कॅब अजून ५ मिनिटांत येईल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "क्रेडिट कार्ड पेमेंट २००० रुपये यशस्वी झाले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "प्रोजेक्टचे काम पुढच्या आठवड्यापर्यंत वाढवले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "मी घरी पोहोचलो आहे. नंतर बोलतो.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "व्यवहारासाठी OTP 998877. ५ मिनिटे वैध.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "पार्सल तुमच्या दाराजवळ ठेवले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "मीटिंग ३ वाजता ठेवता येईल का?", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "पाण्याचे बिल ३५० रुपये भरायचे आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "bill"}
+{"text": "तुमचा EMI ४५०० रुपये यशस्वीरित्या कापला गेला आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "कालची मॅच बघितलीस का? खूप छान होती!", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "डेंटिस्टची अपॉइंटमेंट उद्या सकाळी १० वाजता आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "appointment"}
+{"text": "आजच्या मीटिंगचे नोट्स अटॅच केले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "तुमचे ट्रेनचे तिकीट निश्चित झाले आहे. सीट B4-12.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "लॉगिन OTP: 112233. कोणालाही सांगू नका.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "आईने तुला कॉल करायला सांगितले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "स्विगी ऑर्डर १० मिनिटांत येईल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "मी पाठवलेला PR अप्रूव्ह करून दे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "खात्यात ५००० रुपये जमा झाले. शिल्लक १५००० रुपये.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "प्रमोशन मिळाल्याबद्दल अभिनंदन!", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "सिक्युरिटी ट्रेनिंग लवकर पूर्ण करा.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "तुमचे ओला ड्रायव्हर आले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "लोनचा EMI ८००० रुपये प्राप्त झाला आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "आज रात्री सर्व्हर मेंटेनन्स असेल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "मला ५ मिनिटे उशीर होईल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "लॉगिन करण्यासाठी OTP 556677 वापरा.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "अमेझॉन पार्सल उद्या डिलिव्हर होईल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "तू मीटिंगला येत आहेस का?", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "गॅसचे बिल ९०० रुपये भरून टाका.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "bill"}
+{"text": "२००० रुपये यशस्वीरित्या ट्रान्सफर झाले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "त्या केकची रेसिपी मला पाठव.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "सलूनची अपॉइंटमेंट संध्याकाळी ५ वाजता आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "appointment"}
+{"text": "गेल्या महिन्याचे बिल अटॅच केले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "तुमची बस सकाळी ८ वाजता सुटेल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "व्हेरिफिकेशन कोड: 889900.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "उद्या किती वाजता भेटायचे?", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "तुमचे किराणा सामान संध्याकाळी ४-६ दरम्यान येईल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "वीकली रिपोर्ट पाठवायला विसरू नका.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "खात्यात १२० रुपये व्याज जमा झाले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "लग्नाच्या वाढदिवसाच्या शुभेच्छा!", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "नवीन नियम एकदा तपासून घ्या.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "तुमचे विमान ३० मिनिटे उशिरा उडेल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "मोबाईल रिचार्ज ५०० रुपये यशस्वी झाले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "नवीन अपडेट लाईव्ह झाले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "मी १० मिनिटांत कॉल करतो.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "सिक्युरिटी कोड 223344.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "मिंत्राचे पार्सल आज येईल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "उद्या आपण प्रोजेक्टबद्दल चर्चा करूया.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "इंटरनेट बिल १५०० रुपये भरायचे आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "bill"}
+{"text": "UPI द्वारे ३०० रुपये पेमेंट झाले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "सिनेमाचे तिकीट बुक केलेस का?", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "कार सर्व्हिससाठी वेळ बुक केली आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "appointment"}
+{"text": "बजेटचे डिटेल्स अटॅच केले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "हॉटेल बुकिंग कन्फर्म झाले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "OTP कोड 778899.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "येताना थोडे दूध घेऊन ये.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "औषधाची ऑर्डर डिलिव्हरीसाठी निघाली आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "जिरा तिकीट अपडेट करून द्या.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "पगाराचा अ‍ॅडव्हान्स ५००० रुपये खात्यात आला आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "गिफ्टबद्दल खूप खूप धन्यवाद!", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "मीटिंग अजून १० मिनिटांत सुरू होईल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "ट्रेन तिकीट PNR: 9988776655.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "विम्याचा हप्ता २५०० रुपये जमा केला आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "डिझाईन फाईल्स अपलोड केल्या आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "मी बाहेर आहे, लवकर ये.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "लॉगिन PIN 1234.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "कुरिअर दुपारी २-४ दरम्यान येईल.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "आज कामाचा रिव्ह्यू करूया.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "पोस्टपेड बिल ६०० रुपये आले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "bill"}
+{"text": "NEFT द्वारे १०००० रुपये पाठवले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "प्रवास सुखाचा होवो!", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "कुत्र्याला डॉक्टरांकडे नेण्याची अपॉइंटमेंट आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "appointment"}
+{"text": "NDA साईन करून द्या.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "फ्लाइटचे चेक-इन पूर्ण झाले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "ईमेल व्हेरिफिकेशन कोड 554433.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "आपण कॉफी शॉपमध्ये भेटूया का?", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "पिझ्झा येत आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "स्लाइड्स थोडे शेअर करा.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "४५० रुपये रिफंड झाले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "आता प्रकृती कशी आहे?", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "अप्रेजल फॉर्म भरून द्या.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "तुमची कार आली आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "SIP साठी २००० रुपये कापले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "क्लायंट मीटिंग चांगल्या प्रकारे पार पडली.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "शुभ प्रभात! दिवस चांगला जावो.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "OTP 991122.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "भाज्या डिलिव्हरीसाठी आल्या आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "कोड मुख्य ब्रँचमध्ये मर्ज करून दे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "DTH रिचार्ज ३५० रुपये यशस्वी झाले आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "bill"}
+{"text": "FD ५०००० रुपये मॅच्युअर झाली आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "तिथे पोहोचल्यावर मला सांग.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "डोळे तपासण्याची वेळ संध्याकाळी ४ वाजता आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "appointment"}
+{"text": "नवीन पॉलिसी एकदा तपासून घ्या.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "बोर्डिंग पास तयार आहे.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "PIN कोड 334455.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "otp"}
+{"text": "बोलण्यासाठी फ्री आहेस का?", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "इलेक्ट्रॉनिक वस्तू पाठवल्या आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "delivery"}
+{"text": "सर्व्हर लॉग तपासा.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "office"}
+{"text": "ATM मधून १००० रुपये काढले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "मदत केल्याबद्दल धन्यवाद.", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
+{"text": "सोमवारी ऑफिसला सुट्टी.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "ड्रायव्हर ५ मिनिटांत येतील.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "travel"}
+{"text": "म्युच्युअल फंडमध्ये १००० रुपये जमा केले आहेत.", "label": "LEGITIMATE", "language": "Marathi", "channel": "sms", "group": "finance"}
+{"text": "नवीन डिझाईनबद्दल तुमचे मत सांगा.", "label": "LEGITIMATE", "language": "Marathi", "channel": "email", "group": "office"}
+{"text": "लवकरच भेटूया!", "label": "LEGITIMATE", "language": "Marathi", "channel": "chat", "group": "personal"}
