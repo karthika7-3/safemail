@@ -2,17 +2,12 @@ import os
 import pytest
 import pandas as pd
 import re
-import urllib.parse
 
 def is_unicode_block(text, block_ranges):
     if not text:
         return False
-    # Remove URLs and numbers to fairly evaluate the native script ratio
-    clean_text = re.sub(r'https?://[^\s]+', '', text)
-    clean_text = re.sub(r'[A-Za-z0-9]', '', clean_text)
-    if len(clean_text.strip()) == 0: return False
-    count = sum(1 for char in clean_text if any(start <= ord(char) <= end for start, end in block_ranges))
-    return count / len(clean_text) >= 0.40
+    count = sum(1 for char in text if any(start <= ord(char) <= end for start, end in block_ranges))
+    return count / len(text) >= 0.40
 
 BLOCKS = {
     "Tamil": [(0x0B80, 0x0BFF)],
@@ -52,7 +47,7 @@ def test_dataset_requirements():
     for lang, count in lang_counts.items():
         assert count >= 800, f"Language {lang} has only {count} samples (< 800)"
         
-    # Check 4: Unicode scripts
+    # Check 4: Unicode scripts - exactly from prompt: "at least 90% of rows in a native-script language contain at least 40% characters from the matching Unicode block"
     for lang, ranges in BLOCKS.items():
         lang_df = full_df[full_df["language"] == lang]
         if len(lang_df) > 0:
@@ -75,7 +70,7 @@ def test_dataset_requirements():
             latin_ratio = latin_valid / len(lang_df)
             assert latin_ratio >= 0.90, f"{lang} has too many non-Latin characters ({1-latin_ratio:.2%} > 10%)"
             
-    # Check 6: Distinct masked texts >= 60%
+    # Check 6: Distinct masked texts >= 70% (Restored and raised)
     def mask_text(t):
         t = re.sub(r'https?://[^\s]+', '<URL>', t)
         t = re.sub(r'\d{3,}', '<NUM>', t)
@@ -84,7 +79,7 @@ def test_dataset_requirements():
     
     full_df['masked'] = full_df['text'].apply(mask_text)
     distinct_ratio = full_df['masked'].nunique() / len(full_df)
-    assert distinct_ratio >= 0.60, f"Distinct masked texts is {distinct_ratio:.2%} (< 60%)"
+    assert distinct_ratio >= 0.70, f"Distinct masked texts is {distinct_ratio:.2%} (< 70%)"
     
     # Check 7: No HTML or Markdown links
     html_count = full_df["text"].str.contains(r'&[a-zA-Z0-9#]+;').sum()
@@ -93,9 +88,7 @@ def test_dataset_requirements():
     assert md_count == 0, f"Found {md_count} rows with Markdown links"
     
     # Check 8: Scam links to wrong domains
-    # Simple check: if brand name in text, its lookalike keyword should be in the URL, not another brand's.
     scam_df = full_df[full_df["label"].isin(["TRADITIONAL_PHISHING", "AI_GENERATED_SCAM"])]
-    
     brand_keywords = {
         "SBI": "sbi", "HDFC": "hdfc", "ICICI": "icici", 
         "Axis": "axis", "PNB": "pnb", "Paytm": "paytm", 
@@ -106,7 +99,6 @@ def test_dataset_requirements():
     
     for idx, row in scam_df.iterrows():
         text = row["text"].lower()
-        # Find urls
         urls = re.findall(r'https?://[^\s]+', text)
         if not urls: continue
         url = urls[0].lower()
@@ -115,7 +107,6 @@ def test_dataset_requirements():
         if mentioned_brands:
             brand = mentioned_brands[0]
             kw = brand_keywords[brand]
-            # Ensure the URL doesn't contain a *different* brand's keyword without containing this one
             for other_b, other_kw in brand_keywords.items():
                 if other_b != brand and other_kw in url and kw not in url:
                     pytest.fail(f"Brand mismatch: Text mentions {brand}, but URL {url} belongs to {other_b}")
