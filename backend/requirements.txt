@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic-settings
+sqlalchemy
+alembic
+pytest
+httpx
+python-dotenv
+slowapi
